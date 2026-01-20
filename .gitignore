@@ -1,0 +1,46 @@
+# Ignore compiled files and build artifacts
+*.class
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+
+# Ignore IDE-specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Ignore dependency directories
+node_modules/
+bower_components/
+
+# Ignore environment files
+.env
+.env.local
+
+# Ignore log files
+*.log
+
+# Ignore OS-generated files
+.DS_Store
+Thumbs.db
+
+# Ignore Verse-specific build files
+build/
+dist/
+out/
+
+# Ignore temporary files
+temp/
+tmp/
+*.tmp
+
+# Ignore backup files
+*~
+*.bak
+
+# Ignore local configuration
+local.config
+config.local.json
